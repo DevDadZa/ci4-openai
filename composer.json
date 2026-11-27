@@ -1,0 +1,12 @@
+{
+  "name": "devdadza/ci4-openai",
+  "description": "OpenAI Responses API integration for CodeIgniter 4: text, summaries and structured extraction.",
+  "type": "library",
+  "license": "proprietary",
+  "authors": [{"name": "Alwyn C. Joubert", "role": "IT operations manager"}],
+  "require": {"php": "^8.2", "codeigniter4/framework": "^4.7.4", "ext-curl": "*", "ext-json": "*"},
+  "require-dev": {"phpunit/phpunit": "^10.5"},
+  "autoload": {"psr-4": {"DevDad\\OpenAI\\": "src/"}},
+  "autoload-dev": {"psr-4": {"DevDad\\OpenAI\\Tests\\": "tests/"}},
+  "scripts": {"test": "phpunit", "demo": "php examples/support-ticket.php"}
+}
